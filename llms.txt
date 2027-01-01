@@ -1,0 +1,14 @@
+# Can tiny Schmidt tails hide large entropy deficits?
+
+At Schmidt tail mass δ beyond rank two and tail rank at most r, the worst two-channel minimum-output entropy deficit equals δ times the rank-r supremum up to O(√δ) nats uniformly in all dimensions.
+
+Read README.md for the physical question. The proof follows this order.
+
+science/result.md — Entropy deficits and the tail law
+science/decomposition.md — Separating the two Schmidt sectors
+science/interference.md — A dimension-free interference bound
+science/flags.md — Channels with flagged sectors
+
+The rank-two endpoint and unbounded channel examples are imported theorems. The estimates concern pure inputs to arbitrary finite channels. The growth rate of G(r) and the best vanishing remainder stay open in this analysis.
+
+Use learning/README.md for the background and the 30-step route, references/README.md for prior results and verification/README.md for the checks. Run python3 verification/check.py at the repository root.
